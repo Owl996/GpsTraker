@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">GpsTracker</string>
+    <string name="delete_dialog_massage">Are you sure you want to delete this track?</string>
+    <string name="delete_dialog_title">Delete track?</string>
+    <string name="empty_track_list">Empty track list</string>
+    <string name="time">Time: </string>
+    <string name="average_speed_km_h">Average Speed:</string>
+    <string name="distance_km">Distance:</string>
+    <string name="track">Track: </string>
+    <string name="save_track">Save track</string>
+    <string name="speed_km_h">Speed:</string>
+</resources>
